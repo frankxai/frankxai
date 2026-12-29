@@ -1,46 +1,82 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/frankxai/frankxai/main/assets/profile-banner-v8.png" alt="Frank Riemer - AI architecture, agent systems and creative worlds" width="100%" />
+  <img src="https://raw.githubusercontent.com/frankxai/frankxai/main/assets/readme/hero.webp" width="100%" alt="Frank as an animated character at a desk above the Amsterdam canals, drawing a bridge with a rust-coloured robot, a white robot and a red lobster">
 </p>
 
-<h1 align="center">Frank Riemer · Founder & AI Architect</h1>
+# Frank Riemer
 
-<p align="center"><strong>Building intelligence that compounds.</strong></p>
+I build AI agent systems, open-source agent skills and tools for creators. I work from Amsterdam and was an AI Architect in Oracle's EMEA AI Center of Excellence before going independent.
 
-I build AI systems, creator tools and original worlds. My work connects the engineering behind useful intelligence with the craft of turning it into a product, a business or a story people care about.
+[frankx.ai](https://frankx.ai) · [LinkedIn](https://www.linkedin.com/in/frank-x-riemer/) · [YouTube](https://www.youtube.com/@frankxai) · [frank@frankx.ai](mailto:frank@frankx.ai)
 
-I'm based in Amsterdam. Formerly an AI Architect in Oracle's EMEA AI Center of Excellence, I now lead a founder portfolio across Starlight Intelligence, GenCreator and Arcanea, and share the work through [FrankX](https://frankx.ai).
+## Open source
 
-## Explore the work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/frankxai/awesome-motion-design-agent-skills"><img src="https://raw.githubusercontent.com/frankxai/frankxai/main/assets/readme/card-motion.webp" width="100%" alt="Mini Frank turning a flip-book viewer"></a>
+      <br><br>
+      <a href="https://github.com/frankxai/awesome-motion-design-agent-skills"><b>Motion design agent skills</b></a>
+      <br>
+      Five skills that teach a coding agent to animate interfaces, sites and video, with a checked catalog of the tools.
+      <br><br>
+      <img src="https://img.shields.io/github/stars/frankxai/awesome-motion-design-agent-skills?style=flat&label=stars&color=30363d" alt="GitHub stars">
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/frankxai/claude-skills-library"><img src="https://raw.githubusercontent.com/frankxai/frankxai/main/assets/readme/card-skills.webp" width="100%" alt="Mini Frank and two robots sorting slides in a library"></a>
+      <br><br>
+      <a href="https://github.com/frankxai/claude-skills-library"><b>Claude skills library</b></a>
+      <br>
+      Agent skills for MCP, design, code review and workflows, plus packs that check the work before an agent calls it done.
+      <br><br>
+      <img src="https://img.shields.io/github/stars/frankxai/claude-skills-library?style=flat&label=stars&color=30363d" alt="GitHub stars">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/frankxai/agentic-creator-os"><img src="https://raw.githubusercontent.com/frankxai/frankxai/main/assets/readme/card-acos.webp" width="100%" alt="Mini Frank and his crew at a control panel"></a>
+      <br><br>
+      <a href="https://github.com/frankxai/agentic-creator-os"><b>Agentic Creator OS</b></a>
+      <br>
+      Skills, commands, agent profiles and safety hooks for creative work, installed locally as plain files.
+      <br><br>
+      <img src="https://img.shields.io/github/stars/frankxai/agentic-creator-os?style=flat&label=stars&color=30363d" alt="GitHub stars">
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/frankxai/awesome-hermes-agents"><img src="https://raw.githubusercontent.com/frankxai/frankxai/main/assets/readme/card-hermes.webp" width="100%" alt="Five small white robots in a row"></a>
+      <br><br>
+      <a href="https://github.com/frankxai/awesome-hermes-agents"><b>Awesome Hermes agents</b></a>
+      <br>
+      Runtimes, interfaces, memory, deployment and operator guides for people running Hermes Agent.
+      <br><br>
+      <img src="https://img.shields.io/github/stars/frankxai/awesome-hermes-agents?style=flat&label=stars&color=30363d" alt="GitHub stars">
+    </td>
+  </tr>
+</table>
 
-| Direction | What I'm building | Start here |
-| --- | --- | --- |
-| **Starlight Intelligence** | Portable context, agent coordination and ways to inspect the work an AI system performs. | [Reference system](https://github.com/frankxai/Starlight-Intelligence-System) · [Starlight](https://starlightintelligence.ai) |
-| **GenCreator & ACOS** | Creator workflows that connect an idea to writing, media and a finished release. | [Agentic Creator OS](https://github.com/frankxai/agentic-creator-os) · [Creator skills](https://github.com/frankxai/creator-skills) · [GenCreator](https://gencreator.ai) |
-| **Arcanea** | Original worlds, stories and tools for people who want to create inside them. | [Arcanea](https://github.com/frankxai/arcanea) · [Web application source](https://github.com/frankxai/arcanea-ai-app) · [Explore the world](https://arcanea.ai) |
-| **FrankX** | Practical architecture, founder field notes, education and creative experiments. | [Architecture skills](https://github.com/frankxai/skills) · [Writing and projects](https://frankx.ai) |
+Install the motion skills in your coding agent:
 
-Music is part of the practice. I compose, experiment with AI-assisted production and explore how sound changes the experience of a story or a working day.
+```bash
+npx skills add frankxai/awesome-motion-design-agent-skills
+```
 
-## Build with me
+More lists: [design](https://github.com/frankxai/awesome-design-agent-skills) · [Hermes skills](https://github.com/frankxai/awesome-hermes-agent-skills) · [agent operating systems](https://github.com/frankxai/awesome-agent-operating-systems) · [AI video routes](https://github.com/frankxai/awesome-ai-video-routes) · [music](https://github.com/frankxai/awesome-music-agent-skills) · [payments](https://github.com/frankxai/awesome-payment-agent-skills) · [automation](https://github.com/frankxai/awesome-automation-agent-skills)
 
-I work with founders, creative teams and technology partners on three kinds of work:
+## What I am building
 
-- **AI architecture and working prototypes:** turn an important workflow into a scoped system with clear ownership, evaluation and a usable handoff.
-- **Workshops and practical education:** help a team build something it can inspect, understand and continue.
-- **Product and creative collaborations:** develop useful tools, public demonstrations, original IP and thoughtful routes to market.
+| | |
+| --- | --- |
+| [Starlight Intelligence](https://starlightintelligence.ai) | Shared context and coordination for teams of AI agents, with a [public reference system](https://github.com/frankxai/Starlight-Intelligence-System). |
+| [GenCreator](https://gencreator.ai) | Workflows that take creators from an idea to writing, media and a finished release. |
+| [Arcanea](https://arcanea.ai) | Original worlds and stories, and the tools to create inside them. [Source](https://github.com/frankxai/arcanea). |
 
-For a collaboration, share the problem, who it serves and the result we could demonstrate together: [frank@frankx.ai](mailto:frank@frankx.ai).
+I also compose music and experiment with AI-assisted production.
 
-## How I lead
+## Work with me
 
-I take responsibility for the quality of the work and the clarity of its promises. I approach the portfolio as a founder and investor: build useful assets, retain the ability to improve them and reinvest with a long horizon.
+- **AI architecture and prototypes.** We turn one important workflow into a working system your team can own.
+- **Workshops.** Your team builds something it can inspect, understand and continue.
+- **Product and creative collaborations.** Useful tools, public demonstrations and original work.
 
-The standard is simple: show the artifact, explain the decision, name what remains unresolved and give the next person something worth building on.
+Write to [frank@frankx.ai](mailto:frank@frankx.ai) with the problem, who has it and the result you want.
 
-[Portfolio and organization map](ECOSYSTEM.md) · [Bio and speaker copy](BIO.md)
-
-<p align="center">
-  <a href="https://frankx.ai">frankx.ai</a> ·
-  <a href="https://www.linkedin.com/in/frank-x-riemer/">LinkedIn</a> ·
-  <a href="https://www.youtube.com/@frankxai">YouTube</a>
-</p>
+[All projects and organizations](ECOSYSTEM.md) · [Bio for speakers and press](BIO.md)
