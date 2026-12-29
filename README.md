@@ -80,5 +80,3 @@ I also compose music and experiment with AI-assisted production.
 Write to [frank@frankx.ai](mailto:frank@frankx.ai) with the problem, who has it and the result you want.
 
 [All projects and organizations](ECOSYSTEM.md) · [Bio for speakers and press](BIO.md)
-
-The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
